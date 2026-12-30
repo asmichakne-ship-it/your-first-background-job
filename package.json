@@ -1,0 +1,10 @@
+{
+  "name": "your-first-background-job",
+  "version": "1.0.0",
+  "private": false,
+  "description": "FlyRank Backend Track Week 4 Assignment A7 - background jobs with Express and Inngest",
+  "type": "module",
+  "scripts": {"start":"node src/server.js","dev":"node --watch src/server.js","test":"node --test"},
+  "engines": {"node":">=20"},
+  "dependencies": {"express":"^4.21.2","inngest":"^3.35.0"}
+}
