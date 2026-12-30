@@ -1,7 +1,7 @@
 # Source layout
 
-- server.js: Express routes, request validation, event dispatch, and Inngest handler.
-- inngest.js: Inngest client and three event-driven/scheduled functions.
-- store.js: in-memory report state and summary counts.
+- `server.js` — Express API and Inngest HTTP serving endpoint.
+- `inngest.js` — the three assignment functions: `say-hello`, `make-report`, and `heartbeat`; includes final-failure handling.
+- `store.js` — intentionally in-memory report map and status counters.
 
-The API responds before report generation. Inngest owns the slow workflow through named steps.
+Run commands and endpoint examples are in the repository root README.
