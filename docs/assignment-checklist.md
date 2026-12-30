@@ -24,7 +24,7 @@ Source: “Your first background job”, FlyRank Internship · Backend Track · 
 - [ ] Observe at least two heartbeat runs one minute apart and their summary lines.
 - [ ] Paste the real POST response and both poll responses into the README.
 - [ ] Add a genuine dashboard screenshot at `docs/inngest-dashboard.png`.
-- [ ] Run `npm test` and confirm all tests pass.
+- [x] Run the five dependency-free Node unit tests; all five passed in a local Node 22 run. GitHub Actions now runs `npm test` on pushes and pull requests.
 
 ## Bonus / stretch work
 
